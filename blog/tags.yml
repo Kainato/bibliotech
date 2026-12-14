@@ -1,19 +1,29 @@
-facebook:
-  label: Facebook
-  permalink: /facebook
-  description: Facebook tag description
+carreira:
+  label: Carreira
+  permalink: /carreira
+  description: Conteúdos sobre crescimento profissional e prática em tecnologia.
 
-hello:
-  label: Hello
-  permalink: /hello
-  description: Hello tag description
+comunicacao:
+  label: Comunicação
+  permalink: /comunicacao
+  description: Conteúdos sobre comunicação técnica, liderança e alinhamento entre equipes.
 
-docusaurus:
-  label: Docusaurus
-  permalink: /docusaurus
-  description: Docusaurus tag description
+arquitetura:
+  label: Arquitetura
+  permalink: /arquitetura
+  description: Conteúdos sobre arquitetura de software e tomada de decisão técnica.
 
-hola:
-  label: Hola
-  permalink: /hola
-  description: Hola tag description
+adr:
+  label: ADR
+  permalink: /adr
+  description: Architecture Decision Records e registros de decisões técnicas.
+
+flutter:
+  label: Flutter
+  permalink: /flutter
+  description: Desenvolvimento mobile e web com Flutter e Dart.
+
+ia:
+  label: Inteligência Artificial
+  permalink: /ia
+  description: Aplicações práticas de IA no desenvolvimento de software e de produtos.

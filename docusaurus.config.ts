@@ -95,16 +95,22 @@ const config: Config = {
           label: "Página Inicial",
           // Com i18n habilitado (pt-BR como default e en como secundário),
           // o home do locale secundário normalmente fica em /en/.
-          // O activeBaseRegex: '^/$' faz com que o item "Página Inicial"
-          // nunca fique ativo quando o usuário estiver em /en/ (ou em outros locales)
-          activeBaseRegex: "^/$",
+          // A ausência de activeBaseRegex evita conflito de ativação entre os locales.
         },
+        /* Sobre Mim */
         {
           type: "docSidebar",
           sidebarId: "aboutSidebar",
           position: "left",
           label: "Sobre Mim",
         },
+        /* Blog */
+        {
+          to: "/blog",
+          position: "left",
+          label: "Blog",
+        },
+        /* Biblioteca de Conteúdos */
         {
           type: "docSidebar",
           sidebarId: "tutorialSidebar",
