@@ -91,7 +91,7 @@ function HomepageHeader() {
         <div className={styles.buttons}>
           <Link
             className={clsx("button button--lg", styles.primaryButton)}
-            to="/docs/power-bi/visao-negocio"
+            to="/docs/apresentacao"
           >
             Explorar Biblioteca <span aria-hidden="true">→</span>
           </Link>

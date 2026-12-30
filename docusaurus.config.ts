@@ -109,12 +109,30 @@ const config: Config = {
           position: "left",
           label: "Blog",
         },
-        /* Biblioteca de Conteúdos */
+        /* Bibliotecas */
         {
           type: "docSidebar",
-          sidebarId: "tutorialSidebar",
+          sidebarId: "developmentSidebar",
           position: "left",
-          label: "Biblioteca de Conteúdos",
+          label: "Dev",
+        },
+        {
+          type: "docSidebar",
+          sidebarId: "qaSidebar",
+          position: "left",
+          label: "QA",
+        },
+        {
+          type: "docSidebar",
+          sidebarId: "uiUxSidebar",
+          position: "left",
+          label: "UI/UX",
+        },
+        {
+          type: "docSidebar",
+          sidebarId: "projectManagementSidebar",
+          position: "left",
+          label: "PM",
         },
         // {to: '/blog', label: 'Blog', position: 'left'},
         // {
