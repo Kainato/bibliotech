@@ -13,9 +13,48 @@ import type { SidebarsConfig } from "@docusaurus/plugin-content-docs";
  Create as many sidebars as you want.
  */
 const sidebars: SidebarsConfig = {
-  overviewSidebar: ["apresentacao"],
+  overviewSidebar: [
+    {
+      type: "doc",
+      id: "apresentacao",
+      className: "sidebar-presentation",
+    },
+  ],
+  dictionarySidebar: [
+    {
+      type: "doc",
+      id: "dicionario/apresentacao",
+      className: "sidebar-presentation",
+    },
+    "dicionario/termos/acessibilidade",
+    "dicionario/termos/api",
+    "dicionario/termos/backlog",
+    "dicionario/termos/branch",
+    "dicionario/termos/ci-cd",
+    "dicionario/termos/dax",
+    "dicionario/termos/deploy",
+    "dicionario/termos/endpoint",
+    "dicionario/termos/framework",
+    "dicionario/termos/ia-generativa",
+    "dicionario/termos/mvp",
+    "dicionario/termos/pipeline",
+    "dicionario/termos/power-bi",
+    "dicionario/termos/prompt",
+    "dicionario/termos/prototipo",
+    "dicionario/termos/qa",
+    "dicionario/termos/requisito",
+    "dicionario/termos/sprint",
+    "dicionario/termos/teste-de-regressao",
+    "dicionario/termos/ui",
+    "dicionario/termos/user-story",
+    "dicionario/termos/ux",
+  ],
   uiUxSidebar: [
-    "areas/ui-ux",
+    {
+      type: "doc",
+      id: "areas/ui-ux",
+      className: "sidebar-presentation",
+    },
     {
       type: "category",
       label: "Portifólio Design em 2 Dias",
@@ -33,7 +72,11 @@ const sidebars: SidebarsConfig = {
     },
   ],
   developmentSidebar: [
-    "areas/desenvolvimento",
+    {
+      type: "doc",
+      id: "areas/desenvolvimento",
+      className: "sidebar-presentation",
+    },
     {
       type: "category",
       label: "Workshop Claude Code",
@@ -46,7 +89,11 @@ const sidebars: SidebarsConfig = {
     },
   ],
   qaSidebar: [
-    "areas/qa",
+    {
+      type: "doc",
+      id: "areas/qa",
+      className: "sidebar-presentation",
+    },
     {
       type: "category",
       label: "IA como apoio ao raciocínio de QA",
@@ -54,7 +101,11 @@ const sidebars: SidebarsConfig = {
     },
   ],
   projectManagementSidebar: [
-    "areas/project-management",
+    {
+      type: "doc",
+      id: "areas/project-management",
+      className: "sidebar-presentation",
+    },
     {
       type: "category",
       label: "Desbloqueando a Mentalidade de Produto",

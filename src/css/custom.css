@@ -128,6 +128,24 @@
   color: var(--ifm-menu-color-active);
 }
 
+.menu__list-item.sidebar-presentation {
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--bt-border);
+}
+
+.menu__list-item.sidebar-presentation > .menu__link {
+  color: var(--bt-accent-text);
+  font-weight: 700;
+  background: var(--bt-accent-surface);
+  border: 1px solid var(--bt-border);
+}
+
+.menu__list-item.sidebar-presentation > .menu__link:hover {
+  color: var(--ifm-menu-color-active);
+  background: var(--ifm-menu-color-background-hover);
+}
+
 .table-of-contents__link--active {
   font-weight: 600;
 }

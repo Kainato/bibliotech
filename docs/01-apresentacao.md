@@ -10,7 +10,9 @@ Esta biblioteca reúne anotações, aprendizados e referências de cursos, works
 
 ## O que você vai encontrar
 
-Os conteúdos estão organizados em quatro bibliotecas na barra superior:
+Os conteúdos estão organizados em um dicionário e quatro bibliotecas na barra superior:
+
+- **[Dicionário](/docs/dicionario/apresentacao):** consulta rápida de termos usados em tecnologia e nas áreas abordadas neste repositório.
 
 - **[UI/UX](/docs/areas/ui-ux):** design, prototipação e portfólio.
 - **[Desenvolvimento](/docs/areas/desenvolvimento):** ferramentas e aplicações práticas de inteligência artificial.
