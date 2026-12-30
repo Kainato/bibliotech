@@ -103,13 +103,6 @@ const config: Config = {
           // o home do locale secundário normalmente fica em /en/.
           // A ausência de activeBaseRegex evita conflito de ativação entre os locales.
         },
-        /* Sobre Mim */
-        {
-          type: "docSidebar",
-          sidebarId: "aboutSidebar",
-          position: "left",
-          label: "Sobre Mim",
-        },
         /* Blog */
         {
           to: "/blog",
@@ -123,11 +116,6 @@ const config: Config = {
           position: "left",
           label: "Biblioteca de Conteúdos",
         },
-        // {
-        //   to: '/docs/intro',
-        //   label: 'Sobre mim',
-        //   position: 'left',
-        // },
         // {to: '/blog', label: 'Blog', position: 'left'},
         // {
         //   href: 'https://github.com/Kainato',
@@ -155,15 +143,6 @@ const config: Config = {
       //   height: 50,
       // },
       links: [
-        // {
-        //   title: 'Docs',
-        //   items: [
-        //     {
-        //       label: 'Tutorial',
-        //       to: '/docs/intro',
-        //     },
-        //   ],
-        // },
         {
           title: "Conecte-se Comigo!",
           items: [
@@ -174,6 +153,10 @@ const config: Config = {
             {
               label: "LinkedIn",
               href: "https://www.linkedin.com/in/kainato/",
+            },
+            {
+              label: "Portfólio",
+              href: "https://kainato.github.io/portfolio",
             },
           ],
         },
