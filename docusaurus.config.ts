@@ -8,6 +8,12 @@ const config: Config = {
   title: "Bibliotech",
   tagline: "Um repositório vivo de conhecimento, projetos e aprendizados",
   favicon: "img/BT.svg",
+  stylesheets: [
+    {
+      href: "https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap",
+      type: "text/css",
+    },
+  ],
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {

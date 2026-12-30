@@ -1,237 +1,210 @@
-/**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
- */
-
-/* You can override the default Infima variables here. */
+/* Tokens compartilhados pelo Infima e pelos componentes do Bibliotech. */
 :root {
-  /* Primary - Azul Escuro (#1B5E9B) */
-  --md-sys-color-primary: rgb(27 94 155);
-  --md-sys-color-surface-tint: rgb(27 94 155);
-  --md-sys-color-on-primary: rgb(255 255 255);
-  --md-sys-color-primary-container: rgb(211 228 245);
-  --md-sys-color-on-primary-container: rgb(0 34 90);
+  --bt-surface: #fff;
+  --bt-border: #c1cbd8;
+  --bt-text-muted: #414b58;
+  --bt-accent-surface: #d3e6ff;
+  --bt-accent-text: #004a7b;
+  --bt-card-radius: 0.75rem;
 
-  /* Secondary - Verde (#2FB86E) */
-  --md-sys-color-secondary: rgb(47 184 110);
-  --md-sys-color-on-secondary: rgb(255 255 255);
-  --md-sys-color-secondary-container: rgb(203 242 220);
-  --md-sys-color-on-secondary-container: rgb(0 53 25);
-
-  /* Tertiary - Roxo (#A78CD4) */
-  --md-sys-color-tertiary: rgb(167 140 212);
-  --md-sys-color-on-tertiary: rgb(255 255 255);
-  --md-sys-color-tertiary-container: rgb(242 224 255);
-  --md-sys-color-on-tertiary-container: rgb(62 24 90);
-
-  --md-sys-color-error: rgb(186 26 26);
-  --md-sys-color-on-error: rgb(255 255 255);
-  --md-sys-color-error-container: rgb(255 218 214);
-  --md-sys-color-on-error-container: rgb(147 0 10);
-  --md-sys-color-background: rgb(252 250 255);
-  --md-sys-color-on-background: rgb(25 27 30);
-  --md-sys-color-surface: rgb(252 250 255);
-  --md-sys-color-on-surface: rgb(25 27 30);
-  --md-sys-color-surface-variant: rgb(222 229 236);
-  --md-sys-color-on-surface-variant: rgb(68 73 81);
-  --md-sys-color-outline: rgb(114 120 128);
-  --md-sys-color-outline-variant: rgb(194 200 208);
-  --md-sys-color-shadow: rgb(0 0 0);
-  --md-sys-color-scrim: rgb(0 0 0);
-  --md-sys-color-inverse-surface: rgb(46 48 51);
-  --md-sys-color-inverse-on-surface: rgb(241 239 244);
-  --md-sys-color-inverse-primary: rgb(159 211 255);
-  --md-sys-color-primary-fixed: rgb(211 228 245);
-  --md-sys-color-on-primary-fixed: rgb(0 34 90);
-  --md-sys-color-primary-fixed-dim: rgb(159 211 255);
-  --md-sys-color-on-primary-fixed-variant: rgb(19 69 126);
-  --md-sys-color-secondary-fixed: rgb(203 242 220);
-  --md-sys-color-on-secondary-fixed: rgb(0 53 25);
-  --md-sys-color-secondary-fixed-dim: rgb(74 214 120);
-  --md-sys-color-on-secondary-fixed-variant: rgb(23 130 64);
-  --md-sys-color-tertiary-fixed: rgb(242 224 255);
-  --md-sys-color-on-tertiary-fixed: rgb(62 24 90);
-  --md-sys-color-tertiary-fixed-dim: rgb(217 169 237);
-  --md-sys-color-on-tertiary-fixed-variant: rgb(128 88 156);
-  --md-sys-color-surface-dim: rgb(218 216 221);
-  --md-sys-color-surface-bright: rgb(252 250 255);
-  --md-sys-color-surface-container-lowest: rgb(255 255 255);
-  --md-sys-color-surface-container-low: rgb(247 245 250);
-  --md-sys-color-surface-container: rgb(241 239 244);
-  --md-sys-color-surface-container-high: rgb(236 234 239);
-  --md-sys-color-surface-container-highest: rgb(230 228 233);
-
-  /* Infima color overrides */
-  --ifm-color-primary: rgb(27 94 155);
-  --ifm-color-primary-dark: rgb(19 69 126);
-  --ifm-color-primary-darker: rgb(13 48 94);
-  --ifm-color-primary-darkest: rgb(0 34 90);
-  --ifm-color-primary-light: rgb(83 145 190);
-  --ifm-color-primary-lighter: rgb(120 177 217);
-  --ifm-color-primary-lightest: rgb(159 211 255);
-  --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(27, 94, 155, 0.1);
+  --ifm-color-primary: #004a7b;
+  --ifm-color-primary-dark: #00426f;
+  --ifm-color-primary-darker: #003e69;
+  --ifm-color-primary-darkest: #003357;
+  --ifm-color-primary-light: #005287;
+  --ifm-color-primary-lighter: #00568d;
+  --ifm-color-primary-lightest: #0067a8;
+  --ifm-font-family-base: "Geist", system-ui, sans-serif;
+  --ifm-heading-font-family: "Space Grotesk", system-ui, sans-serif;
+  --ifm-font-family-monospace: "Space Mono", monospace;
+  --ifm-font-color-base: #191c20;
+  --ifm-background-color: #f8f9fe;
+  --ifm-background-surface-color: var(--bt-surface);
+  --ifm-navbar-background-color: #fff;
+  --ifm-navbar-link-color: #191c20;
+  --ifm-navbar-link-hover-color: #004a7b;
+  --ifm-navbar-shadow: none;
+  --ifm-menu-color: #303b48;
+  --ifm-menu-color-active: #004a7b;
+  --ifm-menu-color-background-active: #d3e6ff;
+  --ifm-menu-color-background-hover: #e8eff7;
+  --ifm-toc-border-color: var(--bt-border);
+  --ifm-color-emphasis-300: #c1cbd8;
+  --ifm-code-background: #e9edf4;
+  --ifm-code-font-size: 90%;
+  --ifm-global-radius: 0.5rem;
+  --ifm-button-border-radius: 0.5rem;
+  --ifm-card-border-radius: var(--bt-card-radius);
+  --ifm-global-shadow-lw: none;
+  --ifm-global-shadow-md: none;
+  --ifm-global-shadow-tl: none;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 74, 123, 0.1);
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme="dark"] {
-  /* Primary - Azul Claro (#7DB3FF) */
-  --md-sys-color-primary: rgb(159 211 255);
-  --md-sys-color-surface-tint: rgb(159 211 255);
-  --md-sys-color-on-primary: rgb(0 34 90);
-  --md-sys-color-primary-container: rgb(19 69 126);
-  --md-sys-color-on-primary-container: rgb(211 228 245);
+  --bt-surface: #1d2228;
+  --bt-border: #414b56;
+  --bt-text-muted: #c7d0dc;
+  --bt-accent-surface: #304b66;
+  --bt-accent-text: #b7d9ff;
 
-  /* Secondary - Verde Claro (#B0F0A8) */
-  --md-sys-color-secondary: rgb(74 214 120);
-  --md-sys-color-on-secondary: rgb(0 53 25);
-  --md-sys-color-secondary-container: rgb(23 130 64);
-  --md-sys-color-on-secondary-container: rgb(203 242 220);
-
-  /* Tertiary - Roxo Claro (#D8ACFF) */
-  --md-sys-color-tertiary: rgb(217 169 237);
-  --md-sys-color-on-tertiary: rgb(62 24 90);
-  --md-sys-color-tertiary-container: rgb(128 88 156);
-  --md-sys-color-on-tertiary-container: rgb(242 224 255);
-
-  --md-sys-color-error: rgb(255 180 171);
-  --md-sys-color-on-error: rgb(105 0 5);
-  --md-sys-color-error-container: rgb(147 0 10);
-  --md-sys-color-on-error-container: rgb(255 218 214);
-  --md-sys-color-background: rgb(25 27 30);
-  --md-sys-color-on-background: rgb(227 226 230);
-  --md-sys-color-surface: rgb(25 27 30);
-  --md-sys-color-on-surface: rgb(227 226 230);
-  --md-sys-color-surface-variant: rgb(68 73 81);
-  --md-sys-color-on-surface-variant: rgb(194 200 208);
-  --md-sys-color-outline: rgb(140 147 155);
-  --md-sys-color-outline-variant: rgb(68 73 81);
-  --md-sys-color-shadow: rgb(0 0 0);
-  --md-sys-color-scrim: rgb(0 0 0);
-  --md-sys-color-inverse-surface: rgb(227 226 230);
-  --md-sys-color-inverse-on-surface: rgb(46 48 51);
-  --md-sys-color-inverse-primary: rgb(27 94 155);
-  --md-sys-color-primary-fixed: rgb(211 228 245);
-  --md-sys-color-on-primary-fixed: rgb(0 34 90);
-  --md-sys-color-primary-fixed-dim: rgb(159 211 255);
-  --md-sys-color-on-primary-fixed-variant: rgb(19 69 126);
-  --md-sys-color-secondary-fixed: rgb(203 242 220);
-  --md-sys-color-on-secondary-fixed: rgb(0 53 25);
-  --md-sys-color-secondary-fixed-dim: rgb(74 214 120);
-  --md-sys-color-on-secondary-fixed-variant: rgb(23 130 64);
-  --md-sys-color-tertiary-fixed: rgb(242 224 255);
-  --md-sys-color-on-tertiary-fixed: rgb(62 24 90);
-  --md-sys-color-tertiary-fixed-dim: rgb(217 169 237);
-  --md-sys-color-on-tertiary-fixed-variant: rgb(128 88 156);
-  --md-sys-color-surface-dim: rgb(25 27 30);
-  --md-sys-color-surface-bright: rgb(71 73 78);
-  --md-sys-color-surface-container-lowest: rgb(20 22 26);
-  --md-sys-color-surface-container-low: rgb(33 35 39);
-  --md-sys-color-surface-container: rgb(37 39 44);
-  --md-sys-color-surface-container-high: rgb(48 50 55);
-  --md-sys-color-surface-container-highest: rgb(58 61 66);
-
-  /* Infima color overrides for dark mode */
-  --ifm-color-primary: rgb(159 211 255);
-  --ifm-color-primary-dark: rgb(120 177 217);
-  --ifm-color-primary-darker: rgb(83 145 190);
-  --ifm-color-primary-darkest: rgb(27 94 155);
-  --ifm-color-primary-light: rgb(211 228 245);
-  --ifm-color-primary-lighter: rgb(234 243 253);
-  --ifm-color-primary-lightest: rgb(255 255 255);
-  --docusaurus-highlighted-code-line-bg: rgba(159, 211, 255, 0.1);
+  --ifm-color-primary: #9ccaff;
+  --ifm-color-primary-dark: #80baff;
+  --ifm-color-primary-darker: #72b3ff;
+  --ifm-color-primary-darkest: #489dff;
+  --ifm-color-primary-light: #b8daff;
+  --ifm-color-primary-lighter: #c6e1ff;
+  --ifm-color-primary-lightest: #f0f7ff;
+  --ifm-font-color-base: #e1e6ed;
+  --ifm-background-color: #15191e;
+  --ifm-background-surface-color: var(--bt-surface);
+  --ifm-navbar-background-color: #1c2127;
+  --ifm-navbar-link-color: #e1e6ed;
+  --ifm-navbar-link-hover-color: #b8daff;
+  --ifm-menu-color: #d5dce5;
+  --ifm-menu-color-active: #d6eaff;
+  --ifm-menu-color-background-active: #304b66;
+  --ifm-menu-color-background-hover: #29333d;
+  --ifm-toc-border-color: var(--bt-border);
+  --ifm-color-emphasis-300: #414b56;
+  --ifm-code-background: #29313a;
+  --docusaurus-highlighted-code-line-bg: rgba(156, 202, 255, 0.15);
 }
 
-/* Navbar: controles superiores sempre claros, independentemente da paleta ativa. */
-.navbar,
+.navbar {
+  color: var(--ifm-navbar-link-color);
+  background: var(--ifm-navbar-background-color);
+  border-bottom: 1px solid var(--bt-border);
+  box-shadow: none;
+}
+
 .navbar__brand,
-.navbar__item,
 .navbar__link,
 .navbar__toggle,
-.navbar__toggle svg,
-.navbar-sidebar__brand,
 .navbar-sidebar__close,
-.navbar-sidebar__close svg {
-  --ifm-navbar-link-hover-color: #fff;
-  color: #fff;
+.navbar button {
+  color: var(--ifm-navbar-link-color);
 }
 
 .navbar__brand:hover,
 .navbar__link:hover,
-.navbar__toggle:hover,
-.navbar-sidebar__close:hover {
-  color: #fff;
-}
-
-.navbar__toggle svg,
-.navbar-sidebar__close svg,
-.navbar button svg,
-.navbar [class*="toggle"] svg {
-  fill: #fff;
-  color: #fff;
-  stroke: #fff;
-}
-
 .navbar__link--active,
-.navbar__link--active:hover {
-  color: #fff;
+.navbar__toggle:hover,
+.navbar-sidebar__close:hover,
+.navbar button:hover {
+  color: var(--ifm-navbar-link-hover-color);
 }
 
-/* Ícone da marca e identidade da app */
 .navbar__brand {
   display: inline-flex;
   align-items: center;
+  font-family: var(--ifm-heading-font-family);
 }
 
-.navbar__logo {
-  display: inline-flex;
-  align-items: center;
+.navbar__logo,
+.navbar__logo img {
   width: 2rem;
   height: 2rem;
-  margin-right: 0.5rem;
 }
 
 .navbar__logo img {
   display: block;
-  width: 2rem;
-  height: 2rem;
-  max-width: none;
   object-fit: contain;
-  opacity: 1;
-  filter: none;
 }
 
-/* Menus laterais e navegação: texto claro, não azul. */
-[data-theme="dark"] {
-  --ifm-link-color: #b8c5d9;
-  --ifm-link-hover-color: #edf3fb;
-  --ifm-menu-color: #d8deea;
-  --ifm-menu-color-active: #ffffff;
-  --ifm-menu-color-background-active: rgba(184, 197, 217, 0.1);
-  --ifm-menu-color-background-hover: rgba(184, 197, 217, 0.08);
+.navbar-sidebar {
+  background: var(--ifm-background-surface-color);
 }
 
-[data-theme="dark"] .menu__link,
-[data-theme="dark"] .menu__list-item-collapsible,
-[data-theme="dark"] .menu__caret,
-[data-theme="dark"] .table-of-contents__link,
-[data-theme="dark"] .markdown a,
-[data-theme="dark"] .theme-doc-markdown a {
-  color: #b8c5d9;
+.menu__link,
+.table-of-contents__link {
+  color: var(--ifm-menu-color);
 }
 
-[data-theme="dark"] .menu__link:hover,
-[data-theme="dark"] .menu__link--active,
-[data-theme="dark"] .menu__link--active:hover,
-[data-theme="dark"] .table-of-contents__link:hover,
-[data-theme="dark"] .table-of-contents__link--active,
-[data-theme="dark"] .markdown a:hover,
-[data-theme="dark"] .theme-doc-markdown a:hover {
-  color: #edf3fb;
+.menu__link:hover,
+.menu__link--active,
+.table-of-contents__link:hover,
+.table-of-contents__link--active {
+  color: var(--ifm-menu-color-active);
 }
 
-[data-theme="dark"] .menu__caret::before,
-[data-theme="dark"] .menu__link--active::before {
-  filter: brightness(0) invert(1);
+.table-of-contents__link--active {
+  font-weight: 600;
+}
+
+.theme-doc-sidebar-container,
+.table-of-contents {
+  border-color: var(--bt-border);
+}
+
+.theme-code-block {
+  overflow: hidden;
+  border: 1px solid var(--bt-border);
+  border-radius: var(--bt-card-radius);
+}
+
+.pagination-nav__link,
+.card,
+.blog-list-page main > article,
+.blog-tags-post-list-page main > article,
+.blog-authors-posts-page main > article {
+  background: var(--bt-surface);
+  border: 1px solid var(--bt-border);
+  border-radius: var(--bt-card-radius);
+  box-shadow: none;
+}
+
+.pagination-nav__link:hover,
+.card:hover {
+  border-color: var(--ifm-color-primary);
+  box-shadow: none;
+}
+
+.blog-list-page main > article,
+.blog-tags-post-list-page main > article,
+.blog-authors-posts-page main > article {
+  padding: 1.75rem;
+}
+
+.badge,
+.theme-doc-version-badge {
+  font-family: var(--ifm-font-family-monospace);
+}
+
+.alert {
+  border-radius: var(--bt-card-radius);
+  box-shadow: none;
+}
+
+.alert--info {
+  color: #17314b;
+  background: #d3e6ff;
+  border: 1px solid #b6cce3;
+  border-left: 4px solid #004a7b;
+}
+
+.alert--info a {
+  color: #004a7b;
+}
+
+[data-theme="dark"] .alert--info {
+  color: #edf5ff;
+  background: #304b66;
+  border-color: #526e89;
+  border-left-color: #9ccaff;
+}
+
+[data-theme="dark"] .alert--info a {
+  color: #d6eaff;
+}
+
+.footer--dark {
+  --ifm-footer-background-color: #2b3036;
+  --ifm-footer-color: #edf1f7;
+  --ifm-footer-link-color: #edf1f7;
+  --ifm-footer-title-color: #fff;
+}
+
+[data-theme="dark"] .footer--dark {
+  --ifm-footer-background-color: #1b1f24;
 }

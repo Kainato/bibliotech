@@ -1,10 +1,77 @@
 import Link from "@docusaurus/Link";
+import Admonition from "@theme/Admonition";
 import Heading from "@theme/Heading";
 import Layout from "@theme/Layout";
 import clsx from "clsx";
 import type { ReactNode } from "react";
 
 import styles from "./index.module.css";
+
+const pillars = [
+  {
+    title: "Documentado por Aprendizado",
+    icon: (
+      <>
+        <path d="M12 7v14" />
+        <path d="M3 18V5a2 2 0 0 1 2-2h3a4 4 0 0 1 4 4 4 4 0 0 1 4-4h3a2 2 0 0 1 2 2v13a1 1 0 0 1-1 1h-4a4 4 0 0 0-4 2 4 4 0 0 0-4-2H4a1 1 0 0 1-1-1Z" />
+      </>
+    ),
+    description: (
+      <>
+        Cada tema presente neste projeto foi documentado com os{" "}
+        <strong>conteúdos aprendidos</strong> e{" "}
+        <strong>referências adicionais</strong> vistos em estudos e workshops
+        que participei e resolvi compartilhar.
+      </>
+    ),
+  },
+  {
+    title: "Consolidação de Conhecimento",
+    icon: (
+      <>
+        <path d="M9 18h6M10 22h4" />
+        <path d="M15.1 14a6 6 0 1 0-6.2 0c.7.5 1.1 1.1 1.1 2h4c0-.9.4-1.5 1.1-2Z" />
+      </>
+    ),
+    description: (
+      <>
+        Explico cada tema com <strong>minhas próprias palavras</strong>, assim o
+        aprendizado se torna muito mais do que apenas assistir a aulas.
+      </>
+    ),
+  },
+  {
+    title: "Referência Ética",
+    icon: (
+      <>
+        <path d="m12 3 2 2.1 2.9-.3.6 2.8 2.5 1.5-1.2 2.7 1.2 2.7-2.5 1.5-.6 2.8-2.9-.3L12 21l-2-2.1-2.9.3-.6-2.8L4 14.9l1.2-2.7L4 9.5 6.5 8l.6-2.8 2.9.3L12 3Z" />
+        <path d="m9 12 2 2 4-4" />
+      </>
+    ),
+    description: (
+      <>
+        Cada projeto vinculado com <strong>créditos ao curso/instrutor</strong>.
+        Conhecimento compartilhado e origem respeitada.
+      </>
+    ),
+  },
+  {
+    title: "Prova de Valor",
+    icon: (
+      <>
+        <path d="m3 17 6-6 4 4 7-7" />
+        <path d="M15 8h5v5" />
+      </>
+    ),
+    description: (
+      <>
+        Uma wiki pessoal bem estruturada conta mais sobre a{" "}
+        <strong>maturidade técnica</strong> do que 10 cursos completados
+        isoladamente.
+      </>
+    ),
+  },
+];
 
 function HomepageHeader() {
   return (
@@ -16,17 +83,23 @@ function HomepageHeader() {
         <p className="hero__subtitle">
           Um repositório vivo de conhecimento e experiências
         </p>
-        <p style={{ fontSize: "1.1rem", marginTop: "1rem", lineHeight: "1.6" }}>
+        <p className={styles.heroDescription}>
           Este espaço documenta minha evolução técnica e serve como guia
-          estruturado para transformar o que seriam os "repositórios parados" em
-          <strong> conhecimento consolidado</strong>.
+          estruturado para transformar o que seriam os "repositórios parados" em{" "}
+          <strong>conhecimento consolidado</strong>.
         </p>
         <div className={styles.buttons}>
           <Link
-            className="button button--secondary button--lg"
+            className={clsx("button button--lg", styles.primaryButton)}
             to="/docs/intro"
           >
-            Saiba mais sobre mim ➡️
+            Saiba mais sobre mim <span aria-hidden="true">→</span>
+          </Link>
+          <Link
+            className={clsx("button button--lg", styles.secondaryButton)}
+            to="/docs/power-bi/visao-negocio"
+          >
+            Explorar Biblioteca <span aria-hidden="true">→</span>
           </Link>
         </div>
       </div>
@@ -36,127 +109,49 @@ function HomepageHeader() {
 
 function ContentSection() {
   return (
-    <section
-      style={{ padding: "2rem 0", textAlign: "center", marginTop: "2rem" }}
-    >
+    <section className={styles.contentSection} aria-labelledby="pillars-title">
       <div className="container">
-        <Heading as="h2" style={{ marginBottom: "2rem" }}>
-          Como Este Projeto Funciona?
-        </Heading>
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
-            gap: "2rem",
-            marginTop: "2rem",
-          }}
-        >
-          <div
-            style={{
-              padding: "1.5rem",
-              backgroundColor: "var(--md-sys-color-surface-container)",
-              borderRadius: "8px",
-              boxShadow: "0 2px 8px rgba(0,0,0,0.1)",
-            }}
-          >
-            <div style={{ fontSize: "2.5rem", marginBottom: "1rem" }}>📚</div>
-            <h3>Documentado por Aprendizado</h3>
-            <p>
-              Cada tema presente neste projeto foi documentado com os{" "}
-              <strong>conteúdos aprendidos</strong> e{" "}
-              <strong>referências adicionais</strong> vistos em estudos e
-              workshops que participei e resolvi compartilhar.
-            </p>
-          </div>
-
-          <div
-            style={{
-              padding: "1.5rem",
-              backgroundColor: "var(--md-sys-color-surface-container)",
-              borderRadius: "8px",
-              boxShadow: "0 2px 8px rgba(0,0,0,0.1)",
-            }}
-          >
-            <div style={{ fontSize: "2.5rem", marginBottom: "1rem" }}>💡</div>
-            <h3>Consolidação de Conhecimento</h3>
-            <p>
-              Explico cada tema com <strong>minhas próprias palavras</strong>,
-              assim o aprendizado se torna muito mais do que apenas assistir a
-              aulas.
-            </p>
-          </div>
-
-          <div
-            style={{
-              padding: "1.5rem",
-              backgroundColor: "var(--md-sys-color-surface-container)",
-              borderRadius: "8px",
-              boxShadow: "0 2px 8px rgba(0,0,0,0.1)",
-            }}
-          >
-            <div style={{ fontSize: "2.5rem", marginBottom: "1rem" }}>🎬</div>
-            <h3>Referência Ética</h3>
-            <p>
-              Cada projeto vinculado com{" "}
-              <strong>créditos ao curso/instrutor</strong>. Conhecimento
-              compartilhado e origem respeitada.
-            </p>
-          </div>
-
-          <div
-            style={{
-              padding: "1.5rem",
-              backgroundColor: "var(--md-sys-color-surface-container)",
-              borderRadius: "8px",
-              boxShadow: "0 2px 8px rgba(0,0,0,0.1)",
-            }}
-          >
-            <div style={{ fontSize: "2.5rem", marginBottom: "1rem" }}>📈</div>
-            <h3>Prova de Valor</h3>
-            <p>
-              Uma wiki pessoal bem estruturada conta mais sobre a{" "}
-              <strong>maturidade técnica</strong> do que 10 cursos completados
-              isoladamente.
-            </p>
-          </div>
+        <div className={styles.sectionHeading}>
+          <Heading as="h2" id="pillars-title">
+            Como Este Projeto Funciona?
+          </Heading>
+          <p>
+            Quatro princípios que transformam anotações de estudo em
+            documentação técnica reutilizável.
+          </p>
         </div>
-      </div>
-    </section>
-  );
-}
-
-function WhyThisMatters() {
-  return (
-    <section
-      style={{ padding: "3rem 2rem", maxWidth: "900px", margin: "0 auto" }}
-    >
-      <Heading as="h2" style={{ marginBottom: "1.5rem", textAlign: "center" }}>
-        Por Que Este Projeto é Importante?
-      </Heading>
-
-      <div
-        style={{
-          backgroundColor: "var(--md-sys-color-primary-container)",
-          border: `2px solid var(--md-sys-color-primary)`,
-          borderRadius: "8px",
-          padding: "1.5rem",
-          marginBottom: "2rem",
-        }}
-      >
-        <p
-          style={{
-            fontSize: "1.1rem",
-            margin: "0",
-            color: "var(--md-sys-color-on-primary-container)",
-          }}
-        >
-          Este projeto é mais do que um portfólio: é uma{" "}
-          <strong>biblioteca tecnológica</strong> que documenta minha{" "}
-          <strong>evolução técnica</strong>, consolida aprendizados e mostra
-          crescimento real. Dessa forma, ele funciona como um guia estruturado
-          para <strong>transformar repositórios parados</strong> em conhecimento
-          útil e duradouro.
-        </p>
+        <div className={styles.pillars}>
+          {pillars.map(({ title, icon, description }) => (
+            <article className={styles.pillar} key={title}>
+              <span className={styles.iconBadge} aria-hidden="true">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  {icon}
+                </svg>
+              </span>
+              <Heading as="h3">{title}</Heading>
+              <p>{description}</p>
+            </article>
+          ))}
+        </div>
+        <div className={styles.importance}>
+          <Admonition type="info" title="Por Que Este Projeto é Importante?">
+            <p>
+              Este projeto é mais do que um portfólio: é uma{" "}
+              <strong>biblioteca tecnológica</strong> que documenta minha{" "}
+              <strong>evolução técnica</strong>, consolida aprendizados e mostra
+              crescimento real. Dessa forma, ele funciona como um guia
+              estruturado para <strong>transformar repositórios parados</strong>{" "}
+              em conhecimento útil e duradouro.
+            </p>
+          </Admonition>
+        </div>
       </div>
     </section>
   );
@@ -171,7 +166,6 @@ export default function Home(): ReactNode {
       <HomepageHeader />
       <main>
         <ContentSection />
-        <WhyThisMatters />
       </main>
     </Layout>
   );
